@@ -23,3 +23,4 @@ misconfigurations — and how to stop them.
 - AWS (IAM, STS, EC2, CloudTrail)
 
 ⚠️ All identifiers are sanitized. No real credentials are included.
+# aws-iam-attack-labs
